@@ -1,0 +1,12 @@
+# Direct dependencies: versions recorded in the successful Python 3.13.18 Colab run.
+# PyArrow was used but its precise installed version was not captured.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+tensorflow==2.22.0
+nltk==3.10.4
+shap==0.54.1
+lime==0.2.0.1
+seaborn==0.13.2
+matplotlib==3.10.0
+pyarrow
